@@ -1,0 +1,26 @@
+
+p{
+    color: #fff
+    font-size 12px;
+   /* font-weight: bold;*/
+    font-style: arial;
+    text-align: justify;
+    padding: 5px;
+    /*text-decoration-line: ;*/
+    line-height: 2;
+    letter-spacing: arial
+    margin-right: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+
+form{
+    background-color: #ea27ee;
+}
+input{
+    margin: 8px;
+    background-color: black;
+    color: white;
+    height: 10em;
+}

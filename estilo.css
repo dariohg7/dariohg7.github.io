@@ -1,0 +1,561 @@
+
+html{
+    background-color: #F2F7FF /*#F2F3AE*/ /*#f4f4f4*/;
+
+}
+div{
+    /*background-color: #F7FFE0;*/
+    height: 500px;
+    width: 200px;
+    margin: 110px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    
+
+
+}
+
+h1{
+    color: #000000;
+    font-size: 370%;
+    background-color: #6CB4EE /*#3A86FF*/ /*#FF8811*/;
+    height: 50px;
+    width: auto;
+    padding: 50px 50px 100px 50px;
+    border-color: black;
+    border: black 3px solid;
+    border-width: 5px;
+    border-style: groove;
+    border-radius: 20px;
+    /*margin-top: 50px;*/
+    font-family: oswald;
+    font-weight: 100;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.enlace{
+    color: black;
+}
+
+.enlace:hover{
+    /*background-color: #FF8811;*/
+}
+
+
+
+
+p{
+    color: #fff
+    font-size 12px;
+   /* font-weight: bold;*/
+    font-style: arial;
+    text-align: justify;
+    padding: 5px;
+    /*text-decoration-line: ;*/
+    line-height: 2;
+    letter-spacing: arial
+    margin-right: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+
+    .parrafoLibre{
+        color: #fff
+        font-size 12px;
+       /* font-weight: bold;*/
+        font-style: arial;
+        text-align: justify;
+        padding: 5px;
+        /*text-decoration-line: ;*/
+        line-height: 2;
+        letter-spacing: arial
+        margin-right: 30px;
+        margin-left: 30px;
+        margin-right: 30px;
+
+    }
+    .parrafoLibre:hover{
+        background-color: #FF8811;
+    }
+
+    .centrado{
+        margin: auto;
+        margin-top: 30px;
+        margin-bottom: 60px;
+        background-color: #F7FFE0;
+        
+    }
+
+    .contenedor{
+        width: 80%;
+        height: auto;
+        /*margin: auto;*/
+        margin-top: 50px;
+        padding: 10px;
+        background-color: #FFFFFF /*#F7FFE0*/;
+
+    }
+
+    .fondoportada{
+        background-image: url(https://entrenadorpersonaloriol.com/wp-content/uploads/2022/02/sports-tools-1024x667.jpg);
+        height: 600px;
+        width: 600px; 
+        margin: auto;
+        margin-top: 50px;
+        margin-bottom: 50px;
+        
+    }
+
+    .párrafos{
+        background-color: /*#DFF2FF*/ #a4bbca /*#41EAD4*/;
+        margin: auto;
+        margin-top: 25px;
+        padding: 5px;
+        height: auto;
+        /*border-color: black;*/
+        /*border: black 3px solid;*/
+        /*border-width: 5px;*/
+        /*border-style: groove;*/
+        width: 80% 
+        
+
+    }
+
+    .apartados{
+        text-decoration: underline;
+        font-size: 130%;
+        font-style: arial;
+        font-weight: bold;
+        padding: 10px;
+        margin-bottom: 5px;
+        height: 10px;
+        
+        
+    }
+    .apartadosgrid{
+        text-decoration: underline;
+        font-size: 200%;
+        margin: 10px;
+        padding: 10px;
+        height: 30px;
+    }
+    .enumeraciones{
+        font-size: 17px;
+        font-style: arial;
+        font-weight: bold;
+    }
+    
+
+    .deportesdebalónportada{
+        background-image: url(deportesdebalónfutbol.jpg);
+        background-size: 100%;
+        height: 300px;
+        width: 100px; 
+        margin: auto;
+        background-repeat: no-repeat;
+
+    }
+
+    .deportesdebalónportada2{
+        background-image: url(https://www.stadior.com/blog/wp-content/uploads/2017/04/balon-baloncesto-oficial.jpg);
+        height: 400px;
+        width: 200px; 
+        margin: auto;
+        background-repeat: no-repeat;
+
+
+        
+    }
+
+    
+    
+    .fútbolportada{
+        background-image: url(https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/B5B9/production/_92212564_gettyimages-185933155.jpg.webp);
+        background-size: 100%;
+        height: 600px;
+        width: auto; 
+        margin: 100px;
+        padding: 30px;
+        margin-top: 50px;
+        /*margin-bottom: 50px;*/
+        background-repeat: no-repeat;
+
+    }
+
+    .fútbolsala{
+        background-image: url(https://www.shutterstock.com/image-photo/lubin-poland-march-12-2025-600nw-2601528161.jpg);
+        height: 600px;
+        width: auto; 
+        margin: auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        background-repeat: no-repeat;
+        
+    }
+    .baloncesto{
+        background-image: url(https://media.vogue.es/photos/5ea1dfcae7a75f000938445e/2:3/w_2560%2Cc_limit/GettyImages-52298709.jpg);
+        background-size: 100%;
+        height: auto;
+        width: auto;
+        margin: 100px;
+        margin-top: 50px;
+        background-repeat: no-repeat;
+    }
+    .imagenfixed{
+        background-image: url(https://www.flaticon.es/icono-gratis/casa_25694);
+        height: 50px;
+        width: 50px;
+    }
+    .flexSectionbaloncesto{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        height: 700px;
+        /*margin: auto;*/
+        justify-content: space-evenly;
+        align-items: center;
+        /*border: 10px solid #000000;*/
+        /*background: rgb(231, 223, 71)*/
+        
+       /* gap: 10px; */
+    }    
+   
+    .flexSection{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        height: 400px;
+        margin: auto;
+        justify-content: space-evenly;
+        align-items: center2;
+        /*border: 10px solid #000000;*/
+        /*background: rgb(231, 223, 71)*/     
+        /*gap: 10px;*/ 
+        
+       
+    
+        }
+    .flexSectionfutbol{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            height: 550px;
+            /*margin: auto;*/
+            justify-content: space-evenly;
+            align-items: center;
+            /*border: 10px solid #000000;*/
+            /*background: rgb(231, 223, 71)*/
+            
+           /* gap: 10px; */
+            
+           
+        
+      }    
+      .flexSectionfutbolsala{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        height: 480px;
+        margin: auto;
+        padding: 50px;
+        /*-webkit-text-stroke: 1px black;*/
+        justify-content: space-evenly;
+        align-items: center;
+        /*border: 10px solid #000000;*/
+        /*background: rgb(231, 223, 71)*/
+        
+        gap: 5px; 
+        
+       
+    
+  }    
+    .caja1balon{
+        flex-basis: 45%;
+        padding: 10px;
+        height: 200px;
+
+    }
+    .caja2balon{
+        padding: 10px;
+        height: 300px;
+        flex-basis: 45%;
+    }
+    .caja1baloncesto{
+        flex-basis: 30%;
+        padding: 20px;
+        height: 310px;
+        width: auto;
+        margin-top: 175px;
+        margin-right: 30px;
+    }
+    .caja1baloncesto:hover{
+        box-shadow: 0 24px 36px #6CB4EE;
+    }
+    .caja2baloncesto{
+        padding: 10px;
+        height: 100vh;
+        flex-basis: 40%;
+    }
+    .caja1{
+        order: 1;
+        flex-grow: 1;
+        flex-basis: 25%;
+        padding: 20px;
+        margin-left: 100px;
+        margin-top: 100px;
+    
+    }
+    .caja1:hover{
+        box-shadow: 0 24px 36px #6CB4EE;
+
+    }
+    
+    .caja2{
+        order: 2;
+        flex-grow: 2;
+        flex-basis: 30%;
+        
+    }
+    .caja3{
+        order: 3;
+        flex-grow: 1;
+        flex-basis: 35%;
+    }
+    .caja4{
+        order: 3;
+        flex-grow: 1;
+        flex-basis: 25%;
+        padding: 40px;
+        margin-top: 120px;
+        margin-left: 50px;
+    }
+    .caja4:hover{
+        box-shadow: 0 24px 36px #6CB4EE;
+    }
+    .caja5{
+        order: 3;
+        flex-grow: 1;
+        flex-basis: 59%;
+    }
+    .caja6{
+        order: 3;
+        flex-grow: 1;
+        flex-basis: 59%;
+    }
+    .caja7{
+        order: 3;
+        flex-grow: 1;
+        flex-basis: 59%;
+    }
+    .griditem{
+        background-color: #6CB4EE;
+        margin: 10px;
+        padding: 10px;
+        font-size: 25px;
+        color: #000000;
+        border-radius: 20px;
+        text-align: center;
+    }
+    .griditem:hover{
+        box-shadow: 0 24px 36px #6CB4EE;
+        transition: all 1s ease;
+        transform: translateY(-10px);
+    }
+    
+    .gridbox{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; /*2fr 4fr 6fr*/ /* monmax(100px, 200px)*/
+        grid-template-rows: 100px 200px;
+        /*grid-template-rows: repeat(10, 150px);*/
+        border-radius: 10%;
+        border: #6CB4EE inset 7px;
+        height: 60vh;
+        width: 75%;
+        padding: 20px;
+        /*gap: 10px;*/
+        row-gap: 30px;
+        column-gap: 50px;
+        background-color: #a4bbca;
+    
+    }
+    .gtriditem:first-child{
+        grid-column-start: 1;
+        grid-column-end: 2;
+    
+    }
+    .griditem:nth-child(2){
+        grid-column-start: 1;
+        grid-column-end: 2;
+    }
+    
+    .griditem:nth-child(3){
+        grid-column-start: 2;
+        grid-column-end: 3;
+        /*grid-row-start: 3;*/
+        /*grid-row-end: 4;*/
+    
+    }
+    .griditem:nth-child(4){
+        grid-column-start: 3;
+        grid-column-end: 5;
+        /*grid-row-start: 4;*/
+        /*grid-row-end: 5;*/
+    }
+    
+
+    li{
+        color: #000000;
+        padding: 5px;
+        margin-left: 40px;
+        
+     }
+    li:hover{
+        color: black;
+        /*background-color: #FF8811;*/
+        /*transform:translateY(-10px);*/
+        
+    }
+    
+    li:visited{
+        background-color: black;
+        
+    }
+    li:first-child{
+        /*background-color: #FF8811;*/
+    }
+    li:nth-child(2){
+        /*background-color: black;*/
+    }
+    .caja:hover{
+    transform: translateY(-10px);
+    
+    
+    }
+    
+    .formulario{
+        background-color: #F2F7FF;
+        
+    }
+    .enviar{
+        background-color: #6CB4EE;
+    }
+    .enviar:hover{
+        background-color: #4c98d6;
+    }
+
+    form{
+        height: 100vh;
+        /*background: linear-gradient(#000, #000)*/
+        
+    }
+    input{
+        margin: 10px;
+        background-color: #FFFFFF;
+        color: #373737;
+        border-color: #FFB4A2;
+        height: 2em;
+    }
+
+    .posicion{
+        height: 80px;
+        width: 80px;
+        /*background-color: #6CB4EE;*/
+        /*border: 2px solid black;*/
+        top: -50px;
+        position: fixed;
+        left: -100px;
+        z-index: 30;
+        /*position: fixed;*/
+    }
+    .posicion1{
+        height: 90px;
+        width: 90px;
+        /*background-color: #6CB4EE;*/
+        /*border: 2px solid black;*/
+        top: -50px;
+        position: fixed;
+        left: -100px;
+        z-index: 30;
+        /*position: fixed;*/
+    }
+    .uno{
+        z-index: 0;
+        position: absolute;
+    }
+    .dos{
+        top: -50px;
+        position: fixed;
+        left: -100px;
+        z-index: 30;
+    }
+    .tres{
+        z-index: 20;
+        position: relative;
+    }
+    .relative{
+        
+    }
+    .barraSuperior{
+        height: 150px;
+        background-color: white;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+    }
+    .barraLateral{
+        height: 100vh;
+        background-color: white;
+        width: 120px;
+        position: fixed;
+        top: 0;
+        left: 0;
+    }
+    .emoji{
+        font-size: 30px;
+    }
+    .emoji:hover{
+        /*background-color: #FF8811;*/
+        transform: translateY(-10px);
+    }
+    .emojinum{
+        font-size: 20px;
+    }
+    .emojinum{
+        transform: translateY(-10px)
+    }
+    /*colores: #04A777(verde oscuro)*/
+
+    .modoNoche{
+        background-color: rgb(61, 56, 56);
+        color: white;
+    }
+    .modoDia{
+        background-color: white;
+        color: black;
+    }
+
+    .divFormulario{
+        background-color: white;
+        width: 400px;
+        height: 400px;
+    }
+
+    .formNoche{
+        background-color: #a4bbca;
+    }
+    .futbol7{
+        background-image: url(https://eeze47eafj4.exactdn.com/es/wp/wp-content/uploads/2025/03/cesped-artificial-campos-de-futbol-7-11.jpg);
+        height: 600px;
+        width: 600px; 
+        border-radius: 100px;
+        border: solid 5px;
+        border-color: #4c98d6;
+        margin-bottom: 50px;
+        margin-top: 50px;
+        margin-left: 200px;
+   
+        
+    }
